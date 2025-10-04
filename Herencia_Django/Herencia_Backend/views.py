@@ -6,4 +6,4 @@ def website_description(request):
     "tradition. Here, every dish tells a story of heritage, family bonds, "
     "and the enduring flavors that connect generations. Join me as I honor "
     "Tatay's legacy and Mama Pines' warmth through food that nourishes "
-    "both body and soul."})
+    "both body and soul AJ."})

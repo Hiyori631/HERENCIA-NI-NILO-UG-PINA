@@ -5,13 +5,11 @@ class Recipe(models.Model):
     ingredients = models.TextField()
     instructions = models.TextField()
 
-    def __str__(self):
-        return self.name
-    
 class Story(models.Model):
     name = models.CharField(max_length=100)
     Description = models.TextField()
     Date = models.TextField()
 
-    def __str__(self):
-        return self.name
+    
+
+    
